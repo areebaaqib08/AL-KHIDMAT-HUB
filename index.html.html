@@ -1241,6 +1241,8 @@
             <option>Fundraising &amp; Events</option>
           </select>
         </div>
+
+        
         <div class="form-group">
           <label for="vWhy">Why do you want to volunteer?</label>
           <textarea id="vWhy" rows="3" placeholder="Share your motivation..." style="resize:vertical"></textarea>
@@ -1480,10 +1482,7 @@
 
 
 <script>
-// ============================================================
-// DATA ARRAYS
-// Rakhne ka faida: HTML hardcode nahi, JS loop se generate hoti hai
-// ============================================================
+
 const events = [
   {
     icon: "🌊", imgClass: "event-img-1",
@@ -1749,7 +1748,7 @@ function isValidEmail(email) {
 }
 
 function isValidPhone(phone) {
-  // Kam se kam 7 digits hone chahiye (spaces/dashes/plus allowed)
+  
   const digitsOnly = phone.replace(/[^0-9]/g, '');
   return digitsOnly.length >= 7;
 }
